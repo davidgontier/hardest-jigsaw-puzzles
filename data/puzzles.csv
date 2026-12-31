@@ -1,0 +1,9 @@
+folder,title,board,tabs,sides,found_by,goal,comment
+01-square,Square,3x3,centered,110201110021,"David, 2019","Make a square, with 3 rows of 3 pieces.","The first puzzle of the collection. There are only 18 puzzles of this size with one solution and nine different pieces, and this one is my favorite. **All of the 18 puzzles have a plain square, in the middle of a side!**"
+02-five-hexagons,Five hexagons,hexagons-5,shifted,0323200,"Claude, 2026","Make a row of 2 hexagons, next to a row of 3 hexagons.","A small one to start with. It is the hardest puzzle of this size (we tried all of them)."
+03-seven-hexagons,Seven hexagons,hexagons-7,shifted,04203231000,"Claude, 2026","Make a row of 3 hexagons, next to a row of 4 hexagons.","Our favorite: few pieces, and a lot of ways to be wrong. It is the hardest puzzle of this size (we tried all of them)."
+04-eight-hexagons,Eight hexagons,hexagons-8,shifted,4404404103004,"Claude, 2026","Make two rows of 4 hexagons.","All the pieces are different, and none of them is equal to its mirror image."
+05-nine-hexagons,Nine hexagons,hexagons-9,shifted,0330103000044330,"Claude, 2026","Make a lozenge, with 3 rows of 3 hexagons.","All the pieces are different."
+06-pyramid,Pyramid,hexagons-10,shifted,242001041000033202,"Claude, 2026","Make a pyramid, with rows of 4, 3, 2 and 1 hexagons.","All the pieces are different."
+07-rectangle,Rectangle,3x4,shifted,42010014223032332,"Claude, 2026","Make a rectangle, with 3 rows of 4 pieces.","The big brother of the square. All the pieces are different."
+08-monster,Monster,3x5,shifted,3201222213044142332300,"Claude, 2026","Make a rectangle, with 3 rows of 5 pieces.","All the pieces are different, and none of them is equal to its mirror image. We are not sure that a human can solve it. If you do, please tell us!"
